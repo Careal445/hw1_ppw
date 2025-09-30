@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kopi Senja</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">Kopi<span>Senja.</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1 class="hero-title-top">Nikmatin <span>Kopi Senja</span> Sekarang juga</h1>
+      <p>Dibuat dari biji kopi Indonesia pilihan untuk pengalaman minum kopi terbaik setiap hari</p>
+      <a href="#menu" class="btn">Beli Sekarang</a>
+    </div>
+  </section>
+
+  <!-- Tentang Kami -->
+<section id="tentang" class="section tentang fore-style">
+  <div class="tentang-container">
+    <div class="tentang-media">
+      <video autoplay muted loop playsinline>
+        <source src="video_kopi_senja.mp4" type="video/mp4">
+        Browser Anda tidak mendukung tag video.
+      </video>
+    </div>
+    <div class="tentang-text">
+      <h3>— Tentang <span>Kopi Senja</span></h3>
+      <h2>Kisah Kami</h2>
+      <p>
+        Kopi Senja hadir untuk menemani hari-harimu dengan secangkir kopi terbaik.
+        Kami menggunakan biji kopi pilihan yang diproses dengan penuh cinta. 
+        Temukan cerita di balik setiap tegukan kopi kami.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Menu -->
+  <section id="menu" class="section menu">
+    <h2>Menu Kami</h2>
+    <div class="menu-container">
+      <div class="menu-item">
+        <div class="img-center"><img src="Espresso.png" alt="Espresso"></div>
+        <h3>Espresso</h3>
+        <p>Rp 15.000</p>
+      </div>
+      <div class="menu-item">
+        <div class="img-center"><img src="Cappucino.png" alt="Cappuccino"></div>
+        <h3>Cappuccino</h3>
+        <p>Rp 20.000</p>
+      </div>
+      <div class="menu-item">
+        <div class="img-center"><img src="Latte.png" alt="Latte"></div>
+        <h3>Latte</h3>
+        <p>Rp 22.000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="section kontak">
+    <h2 style="text-align:center; color:#fff; margin-bottom:32px;">Kontak Kami</h2>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <p><span class="icon">📍</span>Alamat: Jl. Kenangan No. 123, Jakarta</p>
+      </div>
+      <div class="contact-card">
+        <p><span class="icon">📞</span>Telepon: 0813-8415-4408</p>
+      </div>
+      <div class="contact-card">
+        <p><span class="icon">📧</span>Email: carealalif01@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Kopi Senja. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Animasi klik pada navbar
+    const navLinks = document.querySelectorAll('.nav-link');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
